@@ -42,7 +42,7 @@
 
 ### 方式一：下载安装（推荐）
 
-1. 前往 [GitHub Releases](https://github.com/Roxy-0304/band-heart-rate/releases) 下载最新版本
+1. 前往 [GitHub Releases](https://github.com/Luoning77/band-heart-rate/releases) 下载最新版本
 2. 直接运行，无需安装
 
 - **默认启动**：静默启动到系统托盘，无窗口
@@ -51,7 +51,7 @@
 ### 方式二：源码编译
 
 ```bash
-git clone https://github.com/Roxy-0304/band-heart-rate.git
+git clone https://github.com/Luoning77/band-heart-rate.git
 cd band-heart-rate
 
 # 完整版本（系统托盘 + BLE + Web 服务器）

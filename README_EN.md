@@ -42,7 +42,7 @@
 
 ### Option 1: Download (Recommended)
 
-1. Download the latest version from [GitHub Releases](https://github.com/Roxy-0304/band-heart-rate/releases)
+1. Download the latest version from [GitHub Releases](https://github.com/Luoning77/band-heart-rate/releases)
 2. Run directly — no installation needed
 
 - **Default**: Starts silently to system tray, no window
@@ -51,7 +51,7 @@
 ### Option 2: Build from Source
 
 ```bash
-git clone https://github.com/Roxy-0304/band-heart-rate.git
+git clone https://github.com/Luoning77/band-heart-rate.git
 cd band-heart-rate
 
 # Full version (system tray + BLE + web server)

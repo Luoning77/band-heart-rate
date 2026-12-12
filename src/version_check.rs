@@ -27,7 +27,7 @@ pub async fn check_latest_version() -> VersionCheckResult {
         }
     };
 
-    let url = "https://api.github.com/repos/Roxy-0304/band-heart-rate/releases/latest";
+    let url = "https://api.github.com/repos/Luoning77/band-heart-rate/releases/latest";
 
     let resp = match client
         .get(url)

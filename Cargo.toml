@@ -3,7 +3,7 @@ name = "band-heart-rate"
 authors = ["Roxy"]
 version = "0.0.0-dev"
 edition = "2024"
-repository = "https://github.com/Roxy-0304/band-heart-rate"
+repository = "https://github.com/Luoning77/band-heart-rate"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
